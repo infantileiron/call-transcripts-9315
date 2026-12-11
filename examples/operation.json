@@ -1,0 +1,11 @@
+{
+  "command": "acknowledge_article",
+  "expected_generation": 1,
+  "payload": {
+    "ack": "ACK-331",
+    "ticket": "TX-331",
+    "article": "KB-1",
+    "revision": 5,
+    "day": 102
+  }
+}
